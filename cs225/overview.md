@@ -1,3 +1,3 @@
 # Introduction to Data Structures and Algorithms with C++
 
-[Lectures Homepage](archived/lectures.md)
+[Lectures Resources](https://github.com/dwunger/data-structures/wiki/Lecture-Resources)
