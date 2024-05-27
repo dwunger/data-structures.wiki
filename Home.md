@@ -1,3 +1,10 @@
-<meta http-equiv="refresh" content="0; url=https://github.com/dwunger/data-structures/blob/main/docs/index.md">
+# CompSci Landing Page
 
-*If you are seeing this page, redirection has failed.*
+A wrapper repository for multiple courses.
+
+## Table of Contents
+
+- [COMP 211 - Intro to System's Programming at UNC](comp211/overview.md)
+    - [About]()
+- [CS 225 - Intro to Data Structures and Algorithms](cs225/overview.md)
+    - [About]()
